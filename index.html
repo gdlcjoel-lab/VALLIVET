@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vallivet - Clínica Veterinaria. Llevamos más de 10 años en Vallirana cuidando perros, gatos y todo lo que te importa.">
+    <title>Vallivet · Clínica Veterinaria</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BLOQUE 1: HEADER -->
+    <header class="header">
+        <div class="header-container fade-in-up">
+            <a href="#" class="logo">Vallivet · Clínica Veterinaria</a>
+            
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#equipo">Nuestro Equipo</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            
+            <a href="tel:936830901" class="btn btn-primary d-desktop">📞 93 683 09 01</a>
+            
+            <button class="hamburger-menu d-mobile" aria-label="Abrir menú">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Nav Overlay -->
+        <div class="mobile-nav">
+            <nav>
+                <a href="#inicio" class="mobile-link">Inicio</a>
+                <a href="#servicios" class="mobile-link">Servicios</a>
+                <a href="#equipo" class="mobile-link">Nuestro Equipo</a>
+                <a href="#contacto" class="mobile-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- FLOATING CALL BUTTON (Mobile) -->
+    <a href="tel:936830901" class="floating-btn d-mobile">
+        <i class="ph ph-phone"></i>
+    </a>
+
+    <!-- BLOQUE 2: HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg-wrapper">
+            <!-- Imagen dinámica Ken Burns para Hero -->
+            <div class="hero-bg-img"></div>
+            <!-- Mascara transparente estética -->
+            <div class="hero-gradient-mask"></div>
+        </div>
+
+        <div class="hero-content fade-in-up">
+            <h1>Tu mascota en manos de quienes realmente la cuidan.</h1>
+            <h2>Somos Laura y Elena. Llevamos más de 10 años en Vallirana cuidando perros, gatos y todo lo que te importa. Con nombre, con historia y sin prisas.</h2>
+            
+            <div class="hero-ctas">
+                <a href="#contacto" class="btn btn-primary">Pide cita ahora &rarr;</a>
+                <a href="#equipo" class="link-secondary">Conoce a nuestro equipo</a>
+            </div>
+            
+            <p class="micro-trust">⭐⭐⭐⭐⭐ Más de 100 familias nos recomiendan en Google</p>
+        </div>
+    </section>
+
+    <!-- BLOQUE 3: BARRA DE CONFIANZA -->
+    <section class="trust-strip">
+        <div class="trust-container fade-in-up">
+            <div class="trust-item">
+                <i class="ph ph-graduation-cap"></i>
+                <p>Colegiadas por la UAB</p>
+            </div>
+            <div class="trust-separator"></div>
+            <div class="trust-item">
+                <i class="ph ph-microscope"></i>
+                <p>Laboratorio propio en clínica</p>
+            </div>
+            <div class="trust-separator"></div>
+            <div class="trust-item">
+                <i class="ph ph-syringe"></i>
+                <p>Vacunaciones y microchips</p>
+            </div>
+            <div class="trust-separator"></div>
+            <div class="trust-item">
+                <i class="ph ph-chat-circle-text"></i>
+                <p>Trato cercano y sin prisas</p>
+            </div>
+            <div class="trust-separator"></div>
+            <div class="trust-item">
+                <i class="ph ph-currency-eur"></i>
+                <p>Precios claros, sin sorpresas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 4: SOCIAL PROOF / TESTIMONIOS -->
+    <section class="social-proof">
+        <div class="container fade-in-up">
+            <div class="section-headers center">
+                <h2>Lo que dicen quienes ya confían en nosotras</h2>
+                <p class="subtitle">Más de 100 reseñas reales en Google. Léelas de su propia voz.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">1000% recomendadas. Intervinieron quirúrgicamente a nuestra perrita y todo salió excepcionalmente bien. Trato y servicio inmejorables.</p>
+                    <div class="testimonial-author">
+                        <strong>Ignacio S.M.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">Llevo con ellas desde que abrieron. Me han acompañado durante todos estos años, incluso en momentos muy duros. Son súper profesionales, amables y sinceras.</p>
+                    <div class="testimonial-author">
+                        <strong>Asra C.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">No podía haber llevado a mi perrita a mejor sitio para darle un final en paz. Enorme bondad, generosidad y empatía. Eternamente agradecida.</p>
+                    <div class="testimonial-author">
+                        <strong>Mónica B.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">La protectora nos recomendó Vallivet y no podríamos estar más contentos. La operación salió genial y el trato fue impecable desde el principio.</p>
+                    <div class="testimonial-author">
+                        <strong>Vera V.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">Tengo a mi Luna desde hace 7 años y siempre muy bien. Son unas profesionales en su trabajo.</p>
+                    <div class="testimonial-author">
+                        <strong>Jesús M.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">Los precios bastante razonables. Llevo a mi perrito a revisión y todo genial.</p>
+                    <div class="testimonial-author">
+                        <strong>Kathiuska H.</strong>
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <div class="center mt-4">
+                <a href="#" class="btn btn-outline">Ver todas las reseñas en Google &nearr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 5: SERVICIOS -->
+    <section id="servicios" class="services">
+        <div class="container fade-in-up">
+            <div class="section-headers center">
+                <h2>Todo lo que tu mascota puede necesitar, bajo un mismo techo</h2>
+                <p class="subtitle">Desde la primera vacuna hasta los momentos más delicados. Sin derivaciones innecesarias.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Tarjeta 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-stethoscope"></i></div>
+                    <h3>Consulta y Medicina Interna</h3>
+                    <p>Diagnóstico completo con tiempo de calidad. Te explicamos todo con claridad para que entiendas exactamente qué le pasa a tu mascota.</p>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-first-aid"></i></div>
+                    <h3>Cirugía</h3>
+                    <p>Intervenciones con los máximos estándares de seguridad anestésica y post-operatorio de seguimiento personalizado.</p>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-shield-check"></i></div>
+                    <h3>Vacunaciones y Microchip</h3>
+                    <p>Cumplimos con el calendario vacunal y te avisamos cuando toca. El registro del microchip gestionado sin complicaciones.</p>
+                </div>
+                <!-- Tarjeta 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-microscope"></i></div>
+                    <h3>Laboratorio Propio en Clínica</h3>
+                    <p>Los análisis los hacemos aquí mismo. Resultados rápidos, sin esperas de laboratorio externo.</p>
+                </div>
+                <!-- Tarjeta 5 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-files"></i></div>
+                    <h3>Radiología Digital</h3>
+                    <p>Diagnóstico por imagen de alta precisión. Vemos lo que no se ve a simple vista para actuar con seguridad.</p>
+                </div>
+                <!-- Tarjeta 6 (Tienda con foto real) -->
+                <div class="service-card card-with-bg">
+                    <div class="service-img-bg" style="background-image: url('Pet_products_arranged_202603301944.jpeg');"></div>
+                    <div class="service-content-overlay">
+                        <div class="service-icon"><i class="ph ph-paw-print"></i></div>
+                        <h3>Tienda Especializada</h3>
+                        <p>Alimentación específica, antiparasitarios, higiene y complementos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 6: NUESTRO EQUIPO -->
+    <section id="equipo" class="team">
+        <div class="container fade-in-up">
+            <div class="section-headers center">
+                <h2>Las personas detrás de cada consulta</h2>
+                <p class="subtitle">No somos una cadena veterinaria. Somos Laura y Elena, y llevamos años conociendo a tus animales por su nombre.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Bio Laura -->
+                <div class="team-card">
+                    <div class="team-img-wrapper hover-zoom">
+                        <img src="Woman_holding_tabby_202603301947.jpeg" alt="Laura Minguell" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Laura Minguell Timoteo</h3>
+                        <p class="specialties">
+                            <span class="pill">Medicina Felina</span>
+                            <span class="pill">Radiología</span>
+                            <span class="pill">Anestesia</span>
+                        </p>
+                        <p class="colegiada badge">Col. Nº 4909-B (UAB)</p>
+                        <p class="personal-quote">"Lo que más me gusta de mi trabajo es ver a un animal recuperado y a su familia tranquila."</p>
+                    </div>
+                </div>
+                <!-- Bio Elena -->
+                <div class="team-card">
+                    <div class="team-img-wrapper hover-zoom">
+                        <img src="Female_veterinarian_examining_202603301946.jpeg" alt="Elena Rasho" class="team-photo">
+                    </div>
+                    <div class="team-info">
+                        <h3>Elena Rasho Mateos</h3>
+                        <p class="specialties">
+                            <span class="pill">Medicina Interna</span>
+                            <span class="pill">Cirugía</span>
+                            <span class="pill">Citología</span>
+                        </p>
+                        <p class="colegiada badge">Col. Nº 4990-B (UAB)</p>
+                        <p class="personal-quote">"Cada mascota tiene su propio carácter. Por eso no existe el trato estándar aquí."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 7: FAQ DE CONFIANZA -->
+    <section class="faqs">
+        <div class="container fade-in-up">
+            <div class="section-headers center">
+                <h2>Preguntas frecuentes. Respuestas directas.</h2>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Necesito cita previa? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Sí, trabajamos con cita para garantizarte tiempo de calidad y sin esperas. Llámanos o escríbenos por WhatsApp y te damos hueco lo antes posible.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Cuánto cuesta una consulta? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Te informamos del precio antes de empezar. Sin sorpresas, sin letra pequeña. Si necesitas un presupuesto para una intervención, te lo preparamos detallado.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Atienden urgencias? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Llámanos si tu mascota tiene un problema urgente. Si podemos atenderte en el momento, lo haremos. Si no, te orientamos hacia el recurso más cercano disponible.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Cómo funciona el registro del microchip? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Una vez colocado el chip, el registro en la base de datos de la Generalitat requiere seguir la normativa vigente. Te explicamos paso a paso qué necesitas y qué gestionamos nosotras directamente.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Atendéis animales exóticos? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Tenemos productos y atención básica para animales exóticos. Para casos clínicos complejos, te recomendamos el especialista más adecuado sin cobrarte la derivación.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        ¿Dónde estáis y cómo llegar? <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Estamos en Vallirana. Hay aparcamiento fácil en los alrededores. <a href="#contacto">Ver ubicación en mapa &rarr;</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 8: EMOCIONAL -->
+    <section class="emotional">
+        <!-- Foto real con blend transparente en el CSS -->
+        <div class="emotional-img-bg" style="background-image: url('Human_hand_resting_202603301946.jpeg');"></div>
+        <div class="emotional-gradient"></div>
+
+        <div class="emotional-grid container fade-in-up">
+            <div class="emotional-text">
+                <h2>También estamos en los momentos más difíciles.</h2>
+                <p>Despedir a un compañero de vida es una de las experiencias más duras que existen. En Vallivet hemos acompañado a muchas familias en ese momento, con respeto, silencio y mucho cariño. No estarás sola.</p>
+                <div class="emotional-quote">
+                    <p class="quote">"El trato fue inigualable. Comprensión, amabilidad, profesionalidad, empatía y cariño. Salen algunas de las palabras que me vienen al describir mi experiencia."</p>
+                    <p class="author">— <strong>LoTocat</strong> ⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <div><!-- Espacio vacio para que la imagen se vea --></div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 9: CONTACTO FINAL + BACKGROUND VIDEO -->
+    <section id="contacto" class="contact">
+        <!-- Video estético de fondo (Loop suave) -->
+        <div class="video-wrapper">
+             <video autoplay muted loop playsinline class="bg-video">
+                 <!-- Usamos un placeholder cinemático de Pixabay (Gato tranquilo en cama/luz calida) -->
+                 <source src="https://cdn.pixabay.com/video/2019/04/17/22822-331006900_tiny.mp4" type="video/mp4">
+             </video>
+             <!-- Mascara overlay beige para fundir el video -->
+             <div class="video-overlay"></div>
+        </div>
+
+        <div class="container fade-in-up" style="position: relative; z-index: 2;">
+            <div class="section-headers center">
+                <h2>¿Lista para conocernos?</h2>
+                <p class="subtitle">Pedir cita es fácil y rápido. Escríbenos, llámanos o ven directamente.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-form-card">
+                    <form action="#" method="POST" class="contact-form">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre y apellidos">
+                        
+                        <label for="pet">Tipo de mascota</label>
+                        <select id="pet" name="pet" required>
+                            <option value="" disabled selected>Selecciona tu mascota</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                        
+                        <label for="phone">Teléfono de contacto</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Ej: 600 000 000">
+                        
+                        <label for="reason">Motivo de la consulta (breve)</label>
+                        <textarea id="reason" name="reason" rows="3" required placeholder="¿En qué te podemos ayudar?"></textarea>
+                        
+                        <button type="submit" class="btn btn-primary full-width">Enviar solicitud de cita</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-card">
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="ph ph-phone"></i>
+                            <div>
+                                <strong>Teléfono:</strong>
+                                <p>93 683 09 01</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph ph-whatsapp-logo"></i>
+                            <div>
+                                <strong>Móvil / WhatsApp:</strong>
+                                <p>649 013 484</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph ph-map-pin"></i>
+                            <div>
+                                <strong>Dirección:</strong>
+                                <p>Vallirana</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph ph-clock"></i>
+                            <div>
+                                <strong>Horario:</strong>
+                                <p>L-V: 10:00 - 14:00 | 17:00 - 20:30</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11977.264263636733!2d1.9213506456054817!3d41.38556779818817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a49ccdc665b16f%3A0xe51988db9f913d30!2sVallirana%2C%20Barcelona!5e0!3m2!1ses!2ses!4v1711822709232!5m2!1ses!2ses" width="100%" height="250" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 10: FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid fade-in-up">
+            <div class="footer-brand">
+                <h3>Vallivet</h3>
+                <p>"La nostra professió: la Veterinària. La nostra passió: els Animals."</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Avís Legal</a>
+                <a href="#">Política de Privacitat</a>
+                <a href="#contacto">Contacte</a>
+            </div>
+            
+            <div class="footer-socials">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Vallivet 2025. Tots els drets reservats.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
